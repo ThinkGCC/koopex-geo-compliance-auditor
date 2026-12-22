@@ -1,0 +1,10 @@
+{
+  "pricingModel": "PAY_PER_EVENT",
+  "events": {
+    "apify-default-dataset-item": {
+      "eventTitle": "Domain Audited",
+      "eventDescription": "Charged per domain successfully audited for GEO, SEO, and compliance signals.",
+      "eventPriceUsd": 0.005
+    }
+  }
+}

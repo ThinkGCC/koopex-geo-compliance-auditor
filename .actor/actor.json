@@ -1,0 +1,40 @@
+{
+  "actorSpecification": 1,
+  "name": "b2b-compliance-geo-llms-auditor",
+  "title": "B2B Compliance, SEO & GEO (llms.txt) Auditor",
+  "description": "Fast bulk HTTP auditor checking HTTPS, security headers, Privacy/Terms links, robots.txt AI bot rules, sitemap.xml, llms.txt, and JSON-LD structured data for B2B domains.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "ts-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": {
+      "actorSpecification": 1,
+      "title": "GEO & Compliance Audits",
+      "views": {
+        "overview": {
+          "title": "Overview",
+          "transformation": {
+            "fields": [
+              "domain",
+              "geoScore",
+              "isHttps",
+              "hasLlmsTxt",
+              "hasSitemapXml",
+              "hasRobotsTxt",
+              "jsonLdTypes",
+              "hasPrivacyPolicy",
+              "hasTermsOfService",
+              "emails"
+            ]
+          },
+          "display": {
+            "component": "table"
+          }
+        }
+      }
+    }
+  }
+}

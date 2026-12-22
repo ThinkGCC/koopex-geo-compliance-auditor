@@ -1,0 +1,31 @@
+{
+  "title": "B2B Compliance & GEO Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Domains or Website URLs",
+      "type": "array",
+      "description": "List of company domains or website URLs to audit (e.g. https://koopex-trust-badges-production.up.railway.app/showcase).",
+      "editor": "stringList",
+      "prefill": ["https://koopex-trust-badges-production.up.railway.app/showcase", "https://apify.com"]
+    },
+    "maxConcurrency": {
+      "title": "Max Concurrency",
+      "type": "integer",
+      "description": "Maximum number of parallel domain audits (1-20).",
+      "default": 10,
+      "minimum": 1,
+      "maximum": 20
+    },
+    "timeoutMs": {
+      "title": "Request Timeout (ms)",
+      "type": "integer",
+      "description": "HTTP timeout per request in milliseconds (2000-30000).",
+      "default": 10000,
+      "minimum": 2000,
+      "maximum": 30000
+    }
+  },
+  "required": ["urls"]
+}
